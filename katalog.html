@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jelajahi koleksi bouquet dan gift box Fleurish De Luxe.">
+  <title>Katalog | Fleurish De Luxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+  <section class="catalog-hero"><div><p class="eyebrow">Katalog Kami</p><h1>Bouquet & Gift Box</h1><p>Temukan rangkaian bunga dan hadiah terbaik untuk setiap momen spesial ♥</p></div><img src="./assets/catalog-bouquet.jpg" alt="Koleksi buket bunga"></section>
+  <section class="section catalog-section">
+    <div class="filter-row" role="group" aria-label="Filter kategori">
+      <button class="filter-button active" data-filter="all">Semua</button>
+      <button class="filter-button" data-filter="bouquet">Bouquet</button>
+      <button class="filter-button" data-filter="gift">Gift Box</button>
+      <button class="filter-button" data-filter="custom">Custom Order</button>
+      <button class="filter-button" data-filter="special">Momen Spesial</button>
+    </div>
+    <div class="product-grid catalog-grid" id="catalog-grid">
+      <article class="catalog-card" data-category="bouquet"><img src="./assets/product-blue.jpg" alt="Blue Bloom Bouquet"><div><h3>Blue Bloom Bouquet</h3><p>Buket bernuansa biru yang elegan.</p><a class="order-link" data-product="Blue Bloom Bouquet" href="#">Pesan via WhatsApp ↗</a></div></article>
+      <article class="catalog-card" data-category="bouquet"><img src="./assets/product-red.jpg" alt="Romantic Red Bouquet"><div><h3>Romantic Red Bouquet</h3><p>Sentuhan romantis untuk orang tersayang.</p><a class="order-link" data-product="Romantic Red Bouquet" href="#">Pesan via WhatsApp ↗</a></div></article>
+      <article class="catalog-card" data-category="gift"><img src="./assets/product-placeholder.jpg" alt="Gift Box Special"><div><h3>Gift Box Special</h3><p>Hadiah manis untuk momen istimewa.</p><a class="order-link" data-product="Gift Box Special" href="#">Pesan via WhatsApp ↗</a></div></article>
+      <article class="catalog-card" data-category="bouquet"><img src="./assets/hero-bouquet.jpg" alt="Blush Rose Bouquet"><div><h3>Blush Rose Bouquet</h3><p>Rangkaian mawar bernuansa lembut.</p><a class="order-link" data-product="Blush Rose Bouquet" href="#">Pesan via WhatsApp ↗</a></div></article>
+      <article class="catalog-card" data-category="custom"><img src="./assets/about-roses.jpg" alt="Custom Bouquet"><div><h3>Custom Bouquet</h3><p>Rangkaian sesuai warna dan keinginanmu.</p><a class="order-link" data-product="Custom Bouquet" href="#">Pesan via WhatsApp ↗</a></div></article>
+      <article class="catalog-card" data-category="special"><img src="./assets/catalog-bouquet.jpg" alt="Special Moment Bouquet"><div><h3>Special Moment</h3><p>Untuk ulang tahun, wisuda, dan perayaan.</p><a class="order-link" data-product="Special Moment" href="#">Pesan via WhatsApp ↗</a></div></article>
+    </div>
+    <p class="catalog-note">Foto dan nama produk pada halaman ini dapat kamu ganti sesuai katalog serta harga resmi Fleurish De Luxe.</p>
+  </section>
+</main>
+<div id="site-footer"></div><script src="./script.js"></script>
+</body></html>
