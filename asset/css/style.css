@@ -49,7 +49,7 @@ textarea {
 }
 
 .container {
-  width: min(1160px, 92%);
+  width: min(1180px, 92%);
   margin-inline: auto;
 }
 
@@ -75,12 +75,12 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 92px;
+  min-height: 104px;
   gap: 24px;
 }
 
 .brand-logo img {
-  height: 72px;
+  height: 92px;
   width: auto;
   object-fit: contain;
 }
@@ -88,12 +88,12 @@ textarea {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 34px;
+  gap: 36px;
 }
 
 .nav-link {
   font-family: var(--font-serif);
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   color: var(--text-dark);
   position: relative;
   padding-bottom: 4px;
@@ -121,11 +121,10 @@ textarea {
   cursor: pointer;
 }
 
-/* Hero Sections */
+/* Hero Sections — ringkas, teks besar, foto fit tanpa terpotong */
 .hero-band {
   background-color: var(--bg-hero);
-  padding: 24px 0 32px;
-  overflow: hidden;
+  padding: 18px 0 22px;
 }
 
 .hero-grid {
@@ -140,7 +139,7 @@ textarea {
   align-items: center;
   gap: 10px;
   font-family: var(--font-serif);
-  font-size: 0.96rem;
+  font-size: 1.02rem;
   color: var(--text-dark);
   margin: 0 0 8px;
 }
@@ -153,8 +152,8 @@ textarea {
 
 .hero-copy h1 {
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 3.8vw, 3rem);
-  line-height: 1.14;
+  font-size: clamp(2.35rem, 4.4vw, 3.55rem);
+  line-height: 1.12;
   margin: 0 0 12px;
   font-weight: 600;
 }
@@ -167,15 +166,15 @@ textarea {
 .hero-italic {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1.3rem;
+  font-size: 1.45rem;
   margin: 0 0 10px;
 }
 
 .hero-desc,
 .body-copy {
   font-family: var(--font-serif);
-  font-size: 0.98rem;
-  line-height: 1.6;
+  font-size: 1.08rem;
+  line-height: 1.58;
   color: var(--text-dark);
   margin: 0 0 18px;
 }
@@ -185,27 +184,27 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 6px;
 }
 
 .hero-img {
   width: 100%;
-  max-width: 470px;
-  max-height: 360px;
-  border-radius: 20px;
+  max-width: 540px;
+  height: auto;
   object-fit: contain;
 }
 
 .hero-watermark {
   position: absolute;
-  left: -16px;
-  top: 18%;
+  left: -12px;
+  top: 12%;
   z-index: 2;
-  opacity: 0.85;
+  opacity: 0.9;
   pointer-events: none;
 }
 
 .hero-watermark img {
-  height: 64px;
+  height: 76px;
   width: auto;
   object-fit: contain;
 }
@@ -220,9 +219,9 @@ textarea {
   background-color: var(--card-pink);
   color: var(--maroon);
   font-family: var(--font-serif);
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   font-weight: 500;
-  padding: 10px 24px;
+  padding: 10px 26px;
   border-radius: var(--radius-pill);
   border: 1px solid rgba(110, 20, 35, 0.14);
   cursor: pointer;
@@ -290,7 +289,7 @@ textarea {
 .value-item p {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 0.98rem;
+  font-size: 1rem;
   line-height: 1.35;
 }
 
@@ -307,7 +306,7 @@ textarea {
 .section-subtitle {
   margin: 4px 0 0;
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: 1.02rem;
   color: var(--text-muted);
 }
 
@@ -345,7 +344,7 @@ textarea {
 .favorite-title {
   margin: 12px 0 0;
   font-family: var(--font-serif);
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   font-weight: 500;
   color: var(--text-dark);
 }
@@ -360,17 +359,16 @@ textarea {
 
 .story-img {
   width: 100%;
-  max-width: 390px;
-  max-height: 360px;
+  max-width: 440px;
+  height: auto;
   margin-inline: auto;
-  border-radius: 24px;
   object-fit: contain;
 }
 
 .story-copy h2 {
   font-family: var(--font-serif);
-  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-  line-height: 1.2;
+  font-size: clamp(1.9rem, 3.4vw, 2.65rem);
+  line-height: 1.18;
   margin: 0 0 14px;
 }
 
@@ -498,8 +496,8 @@ textarea {
 }
 
 .contact-icon-img {
-  width: 44px;
-  height: 44px;
+  width: 46px;
+  height: 46px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -507,14 +505,14 @@ textarea {
 .contact-pill-item strong {
   display: block;
   font-family: var(--font-serif);
-  font-size: 1.08rem;
+  font-size: 1.1rem;
   line-height: 1.25;
 }
 
 .contact-pill-item span {
   display: block;
   font-family: var(--font-serif);
-  font-size: 0.96rem;
+  font-size: 0.98rem;
   color: var(--text-dark);
 }
 
@@ -524,7 +522,7 @@ textarea {
 
 .social-heading {
   font-family: var(--font-serif);
-  font-size: 1.08rem;
+  font-size: 1.1rem;
   margin: 0 0 12px;
 }
 
@@ -535,8 +533,8 @@ textarea {
 }
 
 .social-icon-link {
-  width: 44px;
-  height: 44px;
+  width: 46px;
+  height: 46px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -556,8 +554,8 @@ textarea {
 }
 
 .tiktok-svg {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   color: var(--maroon);
 }
 
@@ -623,7 +621,7 @@ textarea {
 }
 
 .footer-logo img {
-  height: 68px;
+  height: 86px;
   width: auto;
   object-fit: contain;
 }
@@ -634,7 +632,7 @@ textarea {
   justify-content: center;
   gap: 10px;
   font-family: var(--font-serif);
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .footer-nav a:hover {
@@ -651,7 +649,7 @@ textarea {
 
   .hero-img,
   .story-img {
-    max-height: 320px;
+    max-width: 440px;
   }
 
   .features-strip,
@@ -672,12 +670,16 @@ textarea {
 }
 
 @media (max-width: 640px) {
+  .header-inner {
+    min-height: 88px;
+  }
+
   .brand-logo img {
-    height: 58px;
+    height: 70px;
   }
 
   .footer-logo img {
-    height: 56px;
+    height: 68px;
   }
 
   .nav-toggle {
