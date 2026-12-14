@@ -776,3 +776,44 @@ textarea {
     display: none;
   }
 }
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.contact-pill-item {
+  border-radius: 28px;
+  min-height: 68px;
+}
+
+.contact-pill-item img,
+.contact-icon-img {
+  width: 40px !important;
+  height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  flex: 0 0 40px !important;
+  object-fit: contain !important;
+}
+
+.social-icon-link {
+  width: 40px !important;
+  height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  flex: 0 0 40px !important;
+}
+
+.social-icon-link img {
+  width: 40px !important;
+  height: 40px !important;
+  max-width: 40px !important;
+  max-height: 40px !important;
+  object-fit: contain !important;
+}
+
+.tiktok-svg {
+  width: 34px !important;
+  height: 34px !important;
+}
