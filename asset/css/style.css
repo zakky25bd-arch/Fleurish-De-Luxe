@@ -715,3 +715,173 @@ textarea {
     display: none;
   }
 }
+
+/* Hero — buket lebih besar & sedikit keluar bingkai kanan */
+.hero-band {
+  background-color: var(--bg-hero);
+  padding: 20px 0 24px;
+  overflow: visible;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-right: -36px;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  object-fit: contain;
+  transform: scale(1.06);
+}
+
+/* Kartu Katalog — proporsi tinggi dengan ikon keranjang di kanan bawah */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.product-card {
+  background-color: var(--card-blush);
+  border-radius: 32px;
+  padding: 16px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 360px;
+  gap: 18px;
+}
+
+.product-thumb {
+  background-color: var(--card-pink);
+  border-radius: 26px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 6px 0;
+  margin-top: auto;
+}
+
+.product-name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.cart-order-btn {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--maroon);
+  color: var(--white);
+  font-size: 1.15rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.cart-order-btn:hover {
+  background-color: var(--maroon-dark);
+  transform: scale(1.05);
+}
+
+/* Footer — lengkungan gelombang & logo di kiri */
+.site-footer {
+  position: relative;
+  margin-top: 56px;
+  background-color: var(--maroon);
+  color: var(--white);
+  border-top-left-radius: 50% 44px;
+  border-top-right-radius: 50% 44px;
+  padding: 26px 28px 24px;
+  overflow: hidden;
+}
+
+.footer-wave-row {
+  position: relative;
+  max-width: 1120px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 76px;
+}
+
+.footer-logo {
+  position: absolute;
+  left: 0;
+}
+
+.footer-logo img {
+  height: 82px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-decor {
+  position: absolute;
+  bottom: 24px;
+  font-size: 1.4rem;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.footer-decor-left {
+  left: 14%;
+}
+
+.footer-decor-right {
+  right: 12%;
+}
+
+@media (max-width: 900px) {
+  .hero-visual {
+    margin-right: 0;
+    justify-content: center;
+  }
+
+  .hero-img {
+    transform: none;
+    max-width: 460px;
+  }
+
+  .footer-wave-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-logo {
+    position: static;
+  }
+}
