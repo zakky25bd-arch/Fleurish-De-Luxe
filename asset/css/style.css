@@ -885,3 +885,108 @@ textarea {
     position: static;
   }
 }
+
+/* Kontak — ukuran ikon dikunci tegas agar tidak membengkak */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-info-box {
+  background-color: var(--card-blush);
+  border-radius: var(--radius-card);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-pill-item {
+  background-color: var(--card-pink);
+  border-radius: var(--radius-pill);
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 70px;
+}
+
+.contact-pill-item > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-pill-item img.contact-icon-img,
+.contact-icon-img {
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+  object-fit: contain;
+  flex: 0 0 42px;
+}
+
+.contact-pill-item strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.25;
+}
+
+.contact-pill-item span {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  color: var(--text-dark);
+  overflow-wrap: anywhere;
+}
+
+.social-block {
+  margin-top: 24px;
+}
+
+.social-heading {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  margin: 0 0 12px;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.social-icon-link {
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+  flex: 0 0 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--maroon);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-icon-link:hover {
+  transform: scale(1.08);
+  opacity: 0.85;
+}
+
+.social-icon-link img {
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+  object-fit: contain;
+}
+
+.tiktok-svg {
+  width: 36px;
+  height: 36px;
+  color: var(--maroon);
+}
