@@ -817,3 +817,16 @@ body {
   width: 34px !important;
   height: 34px !important;
 }
+
+.product-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-price {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #5b232a;
+}
